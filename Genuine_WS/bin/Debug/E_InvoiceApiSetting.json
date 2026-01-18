@@ -1,0 +1,11 @@
+{
+  "GSPName": "TaxPro_Sandbox",
+  "AspUserId": "1678789922",
+  "AspPassword": "Admin@123$",
+  "client_id": "",
+  "client_secret": "",
+  "AuthUrl": "http://gstsandbox.charteredinfo.com/eivital/v1.04",
+  "BaseUrl": "http://gstsandbox.charteredinfo.com/eicore/v1.03",
+  "EwbByIRN": "http://gstsandbox.charteredinfo.com/eiewb/v1.03",
+  "CancelEwbUrl": null
+}

@@ -1,0 +1,3358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A7225BC6-BDD7-4296-BB50-39601AFA910C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Genuine_WS</RootNamespace>
+    <AssemblyName>Genuine_WS</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>Addons-250x256.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=10.5.3700.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="DevComponents.DotNetBar2, Version=8.1.0.7, Culture=neutral, PublicKeyToken=5fd520d36328f741, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Karimangalam\VM\Genuine_WS\bin\Debug\DevComponents.DotNetBar2.dll</HintPath>
+    </Reference>
+    <Reference Include="GITCONTROL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Fees-School\Genuine Fees\bin\Debug\GITCONTROL.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Bargur\Sivan\Retail\Genuine_Textile\bin\Debug\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="Newtonsoft.Json, Version=3.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\WINDOWS\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization, Version=3.5.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Attendance\AttendanceMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\AttendanceMaster.designer.cs">
+      <DependentUpon>AttendanceMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ComboboxItem.cs" />
+    <Compile Include="Common\About.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\About.designer.cs">
+      <DependentUpon>About.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\Backup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\Backup.designer.cs">
+      <DependentUpon>Backup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\CircularButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Common\dbfunction1.cs" />
+    <Compile Include="Common\dataClass.cs" />
+    <Compile Include="dbfunction.cs" />
+    <Compile Include="Common\Help_Page_.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\Help_Page_.designer.cs">
+      <DependentUpon>Help_Page_.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\Home.Designer.cs">
+      <DependentUpon>Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\Login.designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\PrivateCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\PrivateCode.designer.cs">
+      <DependentUpon>PrivateCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\RawPrinterHelper.cs" />
+    <Compile Include="Common\SQL_Data.cs" />
+    <Compile Include="Common\Stock_Data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\Stock_Data.designer.cs">
+      <DependentUpon>Stock_Data.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common\stock_table.cs" />
+    <Compile Include="DataSet1.cs">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Bills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Bills.Designer.cs">
+      <DependentUpon>DC_Bills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Store_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Store_Report.Designer.cs">
+      <DependentUpon>Store_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Store_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Store_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Store_stockval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Store_stockval.designer.cs">
+      <DependentUpon>Store_stockval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Store_Wise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Store_Wise.designer.cs">
+      <DependentUpon>Store_Wise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Status_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Status_Report.Designer.cs">
+      <DependentUpon>Status_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Product_Wise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\Product_Wise.Designer.cs">
+      <DependentUpon>Product_Wise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\DC_oRep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\DC_oRep.Designer.cs">
+      <DependentUpon>DC_oRep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\UniqueRep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Report\UniqueRep.Designer.cs">
+      <DependentUpon>UniqueRep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DC_Bills\DC_Print.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DC_Print.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Expenses\Party-Wise Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\Party-Wise Report.designer.cs">
+      <DependentUpon>Party-Wise Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Expenses\DB_Date.cs">
+      <DependentUpon>DB_Date.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Expenses\DB_Group.cs">
+      <DependentUpon>DB_Group.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Expenses\DB.cs">
+      <DependentUpon>DB.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Expenses\Expense Report1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Expense Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Expenses\Expenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\Expenses.designer.cs">
+      <DependentUpon>Expenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Expenses\ExpMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\ExpMaster.designer.cs">
+      <DependentUpon>ExpMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Expenses\Group-Wise Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\Group-Wise Report.designer.cs">
+      <DependentUpon>Group-Wise Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Expenses\Group_Wise_rpt1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Group_Wise_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Expenses\Other Expenses Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\Other Expenses Report.designer.cs">
+      <DependentUpon>Other Expenses Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Expenses\Other_Collections.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\Other_Collections.designer.cs">
+      <DependentUpon>Other_Collections.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Manual_stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Manual_stock.designer.cs">
+      <DependentUpon>Manual_stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CustomerSubmaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\CustomerSubmaster.designer.cs">
+      <DependentUpon>CustomerSubmaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Ownership_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Ownership_Master.Designer.cs">
+      <DependentUpon>Ownership_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\Bank_DB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\Bank_DB.Designer.cs">
+      <DependentUpon>Bank_DB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\Owner_DB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\Owner_DB.Designer.cs">
+      <DependentUpon>Owner_DB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\PE_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\PE_2.Designer.cs">
+      <DependentUpon>PE_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Issue_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Issue_Entry.Designer.cs">
+      <DependentUpon>Issue_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu.Designer.cs">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Assign_RawMat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Assign_RawMat.Designer.cs">
+      <DependentUpon>Assign_RawMat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Expenses\DB_Expenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Expenses\DB_Expenses.Designer.cs">
+      <DependentUpon>DB_Expenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\DB_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\DB_2.Designer.cs">
+      <DependentUpon>DB_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\DB_DayWise.cs">
+      <DependentUpon>DB_DayWise.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\DB.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DB.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Balance_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Balance_Entry.designer.cs">
+      <DependentUpon>Balance_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\BankMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\BankMaster.Designer.cs">
+      <DependentUpon>BankMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Agent_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Agent_Master.Designer.cs">
+      <DependentUpon>Agent_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Brand_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Brand_Master.designer.cs">
+      <DependentUpon>Brand_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Product_Addition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Product_Addition.Designer.cs">
+      <DependentUpon>Product_Addition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Group_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Group_Master.designer.cs">
+      <DependentUpon>Group_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Customer_Addition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Customer_Addition.designer.cs">
+      <DependentUpon>Customer_Addition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CustomerMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\CustomerMaster.designer.cs">
+      <DependentUpon>CustomerMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Payment_Type.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Payment_Type.designer.cs">
+      <DependentUpon>Payment_Type.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Piece_Products.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Piece_Products.Designer.cs">
+      <DependentUpon>Piece_Products.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\PriceList.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PriceList.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Master\Reference_master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Reference_master.Designer.cs">
+      <DependentUpon>Reference_master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\RouteMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\RouteMaster.Designer.cs">
+      <DependentUpon>RouteMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\GoDownMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\GoDownMaster.Designer.cs">
+      <DependentUpon>GoDownMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\JobworkMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\JobworkMaster.Designer.cs">
+      <DependentUpon>JobworkMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\DealerMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\DealerMaster.Designer.cs">
+      <DependentUpon>DealerMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Employee_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Employee_Master.Designer.cs">
+      <DependentUpon>Employee_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Master_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Master_Menu.Designer.cs">
+      <DependentUpon>Master_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Sample.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Sample.Designer.cs">
+      <DependentUpon>Sample.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\ProductMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\ProductMaster.Designer.cs">
+      <DependentUpon>ProductMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Split_Screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Split_Screen.designer.cs">
+      <DependentUpon>Split_Screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Sticker_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\Sticker_Master.designer.cs">
+      <DependentUpon>Sticker_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master\SupplierMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Master\SupplierMaster.Designer.cs">
+      <DependentUpon>SupplierMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\LetterPad1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LetterPad.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\LP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\LP.designer.cs">
+      <DependentUpon>LP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\Bank_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\Bank_Entry.designer.cs">
+      <DependentUpon>Bank_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\Bank_Balance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\Bank_Balance.designer.cs">
+      <DependentUpon>Bank_Balance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\DayBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Other_Transaction\Reports\DayBook.Designer.cs">
+      <DependentUpon>DayBook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Balance_Ledger1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Balance_Ledger.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Balance_Ledger_Duewise1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Balance_Ledger_Duewise.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Credit_Note.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Credit_Note.Designer.cs">
+      <DependentUpon>Credit_Note.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Journal_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Journal_Entry.Designer.cs">
+      <DependentUpon>Journal_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Journal_Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Journal_Payment.Designer.cs">
+      <DependentUpon>Journal_Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Cheque_Collections.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Cheque_Collections.Designer.cs">
+      <DependentUpon>Cheque_Collections.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Route_bal_ledger1_rpt.cs">
+      <DependentUpon>Route_bal_ledger1_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Route_BIllWise_rpt.cs">
+      <DependentUpon>Route_BIllWise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Route_Ledger_Balance_rpt.cs">
+      <DependentUpon>Route_Ledger_Balance_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Route_wise_rpt.cs">
+      <DependentUpon>Route_wise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\RouteWise_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\RouteWise_Ledger.Designer.cs">
+      <DependentUpon>RouteWise_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment_Menu.Designer.cs">
+      <DependentUpon>Payment_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\Balance_Sheet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\Balance_Sheet.Designer.cs">
+      <DependentUpon>Balance_Sheet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\CityWise_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\CityWise_Ledger.Designer.cs">
+      <DependentUpon>CityWise_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\Collection_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\Collection_Report.Designer.cs">
+      <DependentUpon>Collection_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\RouteWise_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\RouteWise_Ledger.Designer.cs">
+      <DependentUpon>RouteWise_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\Party_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\Party_Ledger.Designer.cs">
+      <DependentUpon>Party_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\General_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment_Report\General_Ledger.Designer.cs">
+      <DependentUpon>General_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Pay_Rec.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Pay_Rec.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Register.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Register.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Voucher1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Voucher.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Issue_Report\IE_Prodwise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Issue_Report\IE_Prodwise.designer.cs">
+      <DependentUpon>IE_Prodwise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Issue_Report\IE_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Issue_Report\IE_Report.designer.cs">
+      <DependentUpon>IE_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\PE_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\PE_1.Designer.cs">
+      <DependentUpon>PE_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\Block_wiserep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\Block_wiserep.Designer.cs">
+      <DependentUpon>Block_wiserep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\Wastage_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\Wastage_Report.designer.cs">
+      <DependentUpon>Wastage_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\ProductionStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\ProductionStock.designer.cs">
+      <DependentUpon>ProductionStock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\ProdWise_PD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\ProdWise_PD.designer.cs">
+      <DependentUpon>ProdWise_PD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Product_Price.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Product_Price.designer.cs">
+      <DependentUpon>Product_Price.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Delete\Billwise_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Delete\Billwise_Purchase.Designer.cs">
+      <DependentUpon>Billwise_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Delete\Daily_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Delete\Daily_Purchase.Designer.cs">
+      <DependentUpon>Daily_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Party_Abstract.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Party_Abstract.designer.cs">
+      <DependentUpon>Party_Abstract.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_rpt.cs">
+      <DependentUpon>Purchase_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Purchase_abstract.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Purchase_abstract.designer.cs">
+      <DependentUpon>Purchase_abstract.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Brand_Stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Brand_Stock.Designer.cs">
+      <DependentUpon>Brand_Stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Category_Stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Category_Stock.Designer.cs">
+      <DependentUpon>Category_Stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Negative.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Negative.Designer.cs">
+      <DependentUpon>CurrentStock_Negative.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Daily_Accounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Daily_Accounts.Designer.cs">
+      <DependentUpon>Daily_Accounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Value_Monthly.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Value_Monthly.Designer.cs">
+      <DependentUpon>CurrentStock_Value_Monthly.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Currentstock_value1.cs">
+      <DependentUpon>Currentstock_value.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Value.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Value.Designer.cs">
+      <DependentUpon>CurrentStock_Value.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Monthly.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Monthly.Designer.cs">
+      <DependentUpon>CurrentStock_Monthly.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_SerialNo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_SerialNo.Designer.cs">
+      <DependentUpon>CurrentStock_SerialNo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Order.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_Order.Designer.cs">
+      <DependentUpon>CurrentStock_Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Current_stockrate.cs">
+      <DependentUpon>Current_stockrate.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_MRPWsie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock_MRPWsie.Designer.cs">
+      <DependentUpon>CurrentStock_MRPWsie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Report_GSTMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Report_GSTMenu.Designer.cs">
+      <DependentUpon>Report_GSTMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Current_stockN.cs">
+      <DependentUpon>Current_stockN.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\dailybk_bill1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dailybk_bill.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Product_Stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Product_Stock.Designer.cs">
+      <DependentUpon>Product_Stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SubMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\SubMenu.designer.cs">
+      <DependentUpon>SubMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\TodayStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\TodayStatus.Designer.cs">
+      <DependentUpon>TodayStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Today_Status.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Today_Status.designer.cs">
+      <DependentUpon>Today_Status.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Vendor_Stock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Vendor_Stock.Designer.cs">
+      <DependentUpon>Vendor_Stock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Adjustments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Adjustments.designer.cs">
+      <DependentUpon>Adjustments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Bill_Report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Bill_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\BillFormat_A5_2.cs">
+      <DependentUpon>BillFormat_A5_2.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="DC_Bills\DC_BillFormat_1.cs">
+      <DependentUpon>DC_BillFormat_1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\EST_BillFormat_A5_2.cs">
+      <DependentUpon>EST_BillFormat_A5_2.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Journal\Journalbill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Journal\Journalbill.Designer.cs">
+      <DependentUpon>Journalbill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Journal\Vechilewisejournalrep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Journal\Vechilewisejournalrep.Designer.cs">
+      <DependentUpon>Vechilewisejournalrep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\sales_autobill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\sales_autobill.Designer.cs">
+      <DependentUpon>sales_autobill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Quotation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Quotation.Designer.cs">
+      <DependentUpon>Sales_Quotation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Deleted_Sales\Billwise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Deleted_Sales\Billwise_Sales.Designer.cs">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Deleted_Sales\Daily_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Deleted_Sales\Daily_Sales.Designer.cs">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_10.cs">
+      <DependentUpon>GST_BillFormat_A4_10.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_9.cs">
+      <DependentUpon>GST_BillFormat_A4_9.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A5_4.cs">
+      <DependentUpon>GST_BillFormat_A5_4.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_8.cs">
+      <DependentUpon>GST_BillFormat_A4_8.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\DC_Bill.cs">
+      <DependentUpon>DC_Bill.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\Billwise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\Billwise_Sales.Designer.cs">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\CusWise_oSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\CusWise_oSales.designer.cs">
+      <DependentUpon>CusWise_oSales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\CusWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\CusWise_Sales.Designer.cs">
+      <DependentUpon>CusWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\Daily_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\Daily_Sales.Designer.cs">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\ProdWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Estimate_Report\ProdWise_Sales.Designer.cs">
+      <DependentUpon>ProdWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_5.cs">
+      <DependentUpon>GST_BillFormat_A4_5.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_6.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GST_BillFormat_A4_6.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_6_old.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GST_BillFormat_A4_6_old.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Notepad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Notepad.Designer.cs">
+      <DependentUpon>Notepad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Pivot_Report\Missed_Bills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Pivot_Report\Missed_Bills.designer.cs">
+      <DependentUpon>Missed_Bills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Pivot_Report\Sales_date_Prod.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Pivot_Report\Sales_date_Prod.designer.cs">
+      <DependentUpon>Sales_date_Prod.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Pivot_Report\Sales_Product.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Pivot_Report\Sales_Product.designer.cs">
+      <DependentUpon>Sales_Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\QT2Bill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\QT2Bill.Designer.cs">
+      <DependentUpon>QT2Bill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\QT_BillFormat_A4_WoGST.cs">
+      <DependentUpon>QT_BillFormat_A4_WoGST.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\QT_BillFormat_A4_GST.cs">
+      <DependentUpon>QT_BillFormat_A4_GST.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_4.cs">
+      <DependentUpon>GST_BillFormat_A4_4.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Quotation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Quotation.Designer.cs">
+      <DependentUpon>Quotation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Auditor_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Auditor_Sales.Designer.cs">
+      <DependentUpon>Auditor_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\CusWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\CusWise_Sales.Designer.cs">
+      <DependentUpon>CusWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Cus_ProdWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Cus_ProdWise_Sales.designer.cs">
+      <DependentUpon>Cus_ProdWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Daily_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Daily_Sales.Designer.cs">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\ProdWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\ProdWise_Sales.Designer.cs">
+      <DependentUpon>ProdWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Qutation_A4_3.cs">
+      <DependentUpon>Qutation_A4_3.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Sales_GST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_GST.Designer.cs">
+      <DependentUpon>Sales_GST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4L_2Landsc.cs">
+      <DependentUpon>GST_BillFormat_A4L_2Landsc.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\EST_BillFormat_A4_3.cs">
+      <DependentUpon>EST_BillFormat_A4_3.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_3.cs">
+      <DependentUpon>GST_BillFormat_A4_3.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4L_1Landsc.cs">
+      <DependentUpon>GST_BillFormat_A4L_1Landsc.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Est_BillFormat_A4_2.cs">
+      <DependentUpon>Est_BillFormat_A4_2.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\EST_BillFormat_A5_3.cs">
+      <DependentUpon>EST_BillFormat_A5_3.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Cus_Delivery1.cs">
+      <DependentUpon>Cus_Delivery1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Delivery_Prodwise.cs">
+      <DependentUpon>Delivery_Prodwise.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Cus_Delivery.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cus_Delivery.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A5_1.cs">
+      <DependentUpon>GST_BillFormat_A5_1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GST_BillFormat_A4_2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Prodsal_over1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Prodsal_over.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Billwise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_SalRep\Billwise_Sales.Designer.cs">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\BrandProd1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BrandProd.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Paywise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Paywise_Sales.Designer.cs">
+      <DependentUpon>Paywise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Daily_Sales2_rpt.cs">
+      <DependentUpon>Daily_Sales2_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CusWise_oSales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CusWise_oSales.designer.cs">
+      <DependentUpon>CusWise_oSales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Prodsal_stk1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Prodsal_stk.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Sales_abstract.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Sales_abstract.designer.cs">
+      <DependentUpon>Sales_abstract.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Cus_ProdWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Cus_ProdWise_Sales.designer.cs">
+      <DependentUpon>Cus_ProdWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Delivery_cus.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Delivery_cus.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Split_Screen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Split_Screen.Designer.cs">
+      <DependentUpon>Split_Screen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\TripSheet.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>TripSheet.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Trip_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Trip_Entry.Designer.cs">
+      <DependentUpon>Trip_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Trip_Sheet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Trip_Sheet.Designer.cs">
+      <DependentUpon>Trip_Sheet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_7.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GST_BillFormat_A4_7.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Settings\Color_settings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Color_settings.Designer.cs">
+      <DependentUpon>Color_settings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Settings_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Settings_Menu.Designer.cs">
+      <DependentUpon>Settings_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\Cus_Delivery1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cus_Delivery.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Transaction\PO_Bill.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PO_Bill.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\Status_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\Status_Report.Designer.cs">
+      <DependentUpon>Status_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\Prodwise_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\Prodwise_Report.Designer.cs">
+      <DependentUpon>Prodwise_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\Overall_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\Overall_Report.Designer.cs">
+      <DependentUpon>Overall_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\OrderNo_Wise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PO_Report\OrderNo_Wise.Designer.cs">
+      <DependentUpon>OrderNo_Wise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\DateWise_PD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\DateWise_PD.designer.cs">
+      <DependentUpon>DateWise_PD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\ProdWise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Report\ProdWise.designer.cs">
+      <DependentUpon>ProdWise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\Purchase_Order.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\Purchase_Order.designer.cs">
+      <DependentUpon>Purchase_Order.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\SalRet_BillFormat_A4_1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SalRet_BillFormat_A4_1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Transaction\Stock_Transfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\Stock_Transfer.designer.cs">
+      <DependentUpon>Stock_Transfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\Stock_Transferrpt1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Stock_Transferrpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Transaction\Transaction_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\Transaction_Menu.Designer.cs">
+      <DependentUpon>Transaction_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Report_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Report_Menu.Designer.cs">
+      <DependentUpon>Report_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Balance_Sheet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Balance_Sheet.Designer.cs">
+      <DependentUpon>Balance_Sheet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\CityWise_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\CityWise_Ledger.Designer.cs">
+      <DependentUpon>CityWise_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\City_wise_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>City_wise_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Collection_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Collection_Report.Designer.cs">
+      <DependentUpon>Collection_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Collection_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Collection_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Outstanding_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Outstanding_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Outstanding_rpt12.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Outstanding_rpt1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\PartyWise_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\PartyWise_Ledger.Designer.cs">
+      <DependentUpon>PartyWise_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\General_Ledger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\General_Ledger.Designer.cs">
+      <DependentUpon>General_Ledger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\PartyWise_Bal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\PartyWise_Bal.Designer.cs">
+      <DependentUpon>PartyWise_Bal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\Partywise_Ledger_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Partywise_Ledger_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\City_BIllWise_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>City_BIllWise_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\City_bal_ledger1_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>City_bal_ledger1_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\City_Ledger_Balance_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>City_Ledger_Balance_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Payment\Ledger_Report\DayWise_Balance.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DayWise_Balance.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Attendance\AttendanceMaster.resx">
+      <DependentUpon>AttendanceMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common\About.resx">
+      <DependentUpon>About.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common\Backup.resx">
+      <DependentUpon>Backup.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common\Help_Page_.resx">
+      <DependentUpon>Help_Page_.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common\Home.resx">
+      <DependentUpon>Home.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common\PrivateCode.resx">
+      <DependentUpon>PrivateCode.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Common\Stock_Data.resx">
+      <DependentUpon>Stock_Data.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Bills.resx">
+      <DependentUpon>DC_Bills.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\Store_Report.resx">
+      <DependentUpon>Store_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\Store_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Store_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\Store_stockval.resx">
+      <DependentUpon>Store_stockval.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\Store_Wise.resx">
+      <DependentUpon>Store_Wise.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\Status_Report.resx">
+      <DependentUpon>Status_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\Product_Wise.resx">
+      <DependentUpon>Product_Wise.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\DC_oRep.resx">
+      <DependentUpon>DC_oRep.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Report\UniqueRep.resx">
+      <DependentUpon>UniqueRep.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_Print.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DC_Print.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Party-Wise Report.resx">
+      <DependentUpon>Party-Wise Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\DB_Date.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DB_Date.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\DB_Group.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DB_Group.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\DB.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DB.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Expense Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Expense Report1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Expenses.resx">
+      <DependentUpon>Expenses.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\ExpMaster.resx">
+      <DependentUpon>ExpMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Group-Wise Report.resx">
+      <DependentUpon>Group-Wise Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Group_Wise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Group_Wise_rpt1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Other Expenses Report.resx">
+      <DependentUpon>Other Expenses Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\Other_Collections.resx">
+      <DependentUpon>Other_Collections.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Manual_stock.resx">
+      <DependentUpon>Manual_stock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\CustomerSubmaster.resx">
+      <DependentUpon>CustomerSubmaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Ownership_Master.resx">
+      <DependentUpon>Ownership_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Reports\Bank_DB.resx">
+      <DependentUpon>Bank_DB.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Reports\Owner_DB.resx">
+      <DependentUpon>Owner_DB.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\PE_2.resx">
+      <DependentUpon>PE_2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Issue_Entry.resx">
+      <DependentUpon>Issue_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu.resx">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Assign_RawMat.resx">
+      <DependentUpon>Assign_RawMat.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Expenses\DB_Expenses.resx">
+      <DependentUpon>DB_Expenses.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Reports\DB_2.resx">
+      <DependentUpon>DB_2.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Reports\DB_DayWise.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DB_DayWise.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Reports\DB.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DB.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Balance_Entry.resx">
+      <DependentUpon>Balance_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\BankMaster.resx">
+      <DependentUpon>BankMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Agent_Master.resx">
+      <DependentUpon>Agent_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Brand_Master.resx">
+      <DependentUpon>Brand_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Product_Addition.resx">
+      <DependentUpon>Product_Addition.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Group_Master.resx">
+      <DependentUpon>Group_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Customer_Addition.resx">
+      <DependentUpon>Customer_Addition.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\CustomerMaster.resx">
+      <DependentUpon>CustomerMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Payment_Type.resx">
+      <DependentUpon>Payment_Type.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Piece_Products.resx">
+      <DependentUpon>Piece_Products.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\PriceList.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PriceList.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Reference_master.resx">
+      <DependentUpon>Reference_master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\RouteMaster.resx">
+      <DependentUpon>RouteMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\GoDownMaster.resx">
+      <DependentUpon>GoDownMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\JobworkMaster.resx">
+      <DependentUpon>JobworkMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\DealerMaster.resx">
+      <DependentUpon>DealerMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Employee_Master.resx">
+      <DependentUpon>Employee_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Master_Menu.resx">
+      <DependentUpon>Master_Menu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Sample.resx">
+      <DependentUpon>Sample.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\ProductMaster.resx">
+      <DependentUpon>ProductMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Split_Screen.resx">
+      <DependentUpon>Split_Screen.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\Sticker_Master.resx">
+      <DependentUpon>Sticker_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master\SupplierMaster.resx">
+      <DependentUpon>SupplierMaster.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\LetterPad.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>LetterPad1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\LP.resx">
+      <DependentUpon>LP.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Bank_Entry.resx">
+      <DependentUpon>Bank_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Reports\Bank_Balance.resx">
+      <DependentUpon>Bank_Balance.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Other_Transaction\Reports\DayBook.resx">
+      <DependentUpon>DayBook.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Balance_Ledger.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Balance_Ledger1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Balance_Ledger_Duewise.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Balance_Ledger_Duewise1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Credit_Note.resx">
+      <DependentUpon>Credit_Note.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Journal_Entry.resx">
+      <DependentUpon>Journal_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Journal_Payment.resx">
+      <DependentUpon>Journal_Payment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Cheque_Collections.resx">
+      <DependentUpon>Cheque_Collections.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Route_bal_ledger1_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Route_bal_ledger1_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Route_BIllWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Route_BIllWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Route_Ledger_Balance_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Route_Ledger_Balance_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Route_wise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Route_wise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\RouteWise_Ledger.resx">
+      <DependentUpon>RouteWise_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment_Menu.resx">
+      <DependentUpon>Payment_Menu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment_Report\Balance_Sheet.resx">
+      <DependentUpon>Balance_Sheet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment_Report\CityWise_Ledger.resx">
+      <DependentUpon>CityWise_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment_Report\Collection_Report.resx">
+      <DependentUpon>Collection_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment_Report\RouteWise_Ledger.resx">
+      <DependentUpon>RouteWise_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment_Report\Party_Ledger.resx">
+      <DependentUpon>Party_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment_Report\General_Ledger.resx">
+      <DependentUpon>General_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Pay_Rec.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Pay_Rec.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Register.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Register.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Voucher.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Voucher1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Issue_Report\IE_Prodwise.resx">
+      <DependentUpon>IE_Prodwise.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Issue_Report\IE_Report.resx">
+      <DependentUpon>IE_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\PE_1.resx">
+      <DependentUpon>PE_1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Production_Report\Block_wiserep.resx">
+      <DependentUpon>Block_wiserep.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Production_Report\Wastage_Report.resx">
+      <DependentUpon>Wastage_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Production_Report\ProductionStock.resx">
+      <DependentUpon>ProductionStock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Production_Report\ProdWise_PD.resx">
+      <DependentUpon>ProdWise_PD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Product_Price.resx">
+      <DependentUpon>Product_Price.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Delete\Billwise_Purchase.resx">
+      <DependentUpon>Billwise_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Delete\Daily_Purchase.resx">
+      <DependentUpon>Daily_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\Party_Abstract.resx">
+      <DependentUpon>Party_Abstract.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Purchase_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\Purchase_abstract.resx">
+      <DependentUpon>Purchase_abstract.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Brand_Stock.resx">
+      <DependentUpon>Brand_Stock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Category_Stock.resx">
+      <DependentUpon>Category_Stock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock_Negative.resx">
+      <DependentUpon>CurrentStock_Negative.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Daily_Accounts.resx">
+      <DependentUpon>Daily_Accounts.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock_Value_Monthly.resx">
+      <DependentUpon>CurrentStock_Value_Monthly.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Currentstock_value.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Currentstock_value1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock_Value.resx">
+      <DependentUpon>CurrentStock_Value.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock_Monthly.resx">
+      <DependentUpon>CurrentStock_Monthly.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock_SerialNo.resx">
+      <DependentUpon>CurrentStock_SerialNo.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock_Order.resx">
+      <DependentUpon>CurrentStock_Order.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Current_stockrate.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Current_stockrate.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock_MRPWsie.resx">
+      <DependentUpon>CurrentStock_MRPWsie.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Report_GSTMenu.resx">
+      <DependentUpon>Report_GSTMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Current_stockN.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Current_stockN.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\dailybk_bill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>dailybk_bill1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Product_Stock.resx">
+      <DependentUpon>Product_Stock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SubMenu.resx">
+      <DependentUpon>SubMenu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\TodayStatus.resx">
+      <DependentUpon>TodayStatus.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Today_Status.resx">
+      <DependentUpon>Today_Status.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Vendor_Stock.resx">
+      <DependentUpon>Vendor_Stock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Adjustments.resx">
+      <DependentUpon>Adjustments.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Bill_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Bill_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\BillFormat_A5_2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BillFormat_A5_2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DC_Bills\DC_BillFormat_1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DC_BillFormat_1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\EST_BillFormat_A5_2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>EST_BillFormat_A5_2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Journal\Journalbill.resx">
+      <DependentUpon>Journalbill.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Journal\Vechilewisejournalrep.resx">
+      <DependentUpon>Vechilewisejournalrep.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\sales_autobill.resx">
+      <DependentUpon>sales_autobill.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Quotation.resx">
+      <DependentUpon>Sales_Quotation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Deleted_Sales\Billwise_Sales.resx">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Deleted_Sales\Daily_Sales.resx">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_10.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_10.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_9.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_9.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A5_4.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A5_4.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_8.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_8.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\DC_Bill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DC_Bill.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Estimate_Report\Billwise_Sales.resx">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Estimate_Report\CusWise_oSales.resx">
+      <DependentUpon>CusWise_oSales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Estimate_Report\CusWise_Sales.resx">
+      <DependentUpon>CusWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Estimate_Report\Daily_Sales.resx">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Estimate_Report\ProdWise_Sales.resx">
+      <DependentUpon>ProdWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_5.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_5.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_6.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_6.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_6_old.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_6_old.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Notepad.resx">
+      <DependentUpon>Notepad.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Pivot_Report\Missed_Bills.resx">
+      <DependentUpon>Missed_Bills.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Pivot_Report\Sales_date_Prod.resx">
+      <DependentUpon>Sales_date_Prod.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Pivot_Report\Sales_Product.resx">
+      <DependentUpon>Sales_Product.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\QT2Bill.resx">
+      <DependentUpon>QT2Bill.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\QT_BillFormat_A4_WoGST.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>QT_BillFormat_A4_WoGST.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\QT_BillFormat_A4_GST.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>QT_BillFormat_A4_GST.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_4.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_4.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Quotation.resx">
+      <DependentUpon>Quotation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_SalRep\Auditor_Sales.resx">
+      <DependentUpon>Auditor_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_SalRep\CusWise_Sales.resx">
+      <DependentUpon>CusWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_SalRep\Cus_ProdWise_Sales.resx">
+      <DependentUpon>Cus_ProdWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_SalRep\Daily_Sales.resx">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_SalRep\ProdWise_Sales.resx">
+      <DependentUpon>ProdWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Qutation_A4_3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Qutation_A4_3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_GST.resx">
+      <DependentUpon>Sales_GST.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4L_2Landsc.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4L_2Landsc.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\EST_BillFormat_A4_3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>EST_BillFormat_A4_3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4L_1Landsc.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4L_1Landsc.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Est_BillFormat_A4_2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Est_BillFormat_A4_2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\EST_BillFormat_A5_3.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>EST_BillFormat_A5_3.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Cus_Delivery1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cus_Delivery1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Delivery_Prodwise.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Delivery_Prodwise.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Cus_Delivery.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cus_Delivery.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A5_1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A5_1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Prodsal_over.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Prodsal_over1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_SalRep\Billwise_Sales.resx">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\BrandProd.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrandProd1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Paywise_Sales.resx">
+      <DependentUpon>Paywise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Daily_Sales2_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Daily_Sales2_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\CusWise_oSales.resx">
+      <DependentUpon>CusWise_oSales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Prodsal_stk.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Prodsal_stk1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Sales_abstract.resx">
+      <DependentUpon>Sales_abstract.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Cus_ProdWise_Sales.resx">
+      <DependentUpon>Cus_ProdWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Delivery_cus.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Delivery_cus.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Split_Screen.resx">
+      <DependentUpon>Split_Screen.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\TripSheet.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>TripSheet.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Trip_Entry.resx">
+      <DependentUpon>Trip_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Trip_Sheet.resx">
+      <DependentUpon>Trip_Sheet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_7.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_7.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Color_settings.resx">
+      <DependentUpon>Color_settings.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Settings_Menu.resx">
+      <DependentUpon>Settings_Menu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Cus_Delivery.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cus_Delivery1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PO_Bill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PO_Bill.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PO_Report\Status_Report.resx">
+      <DependentUpon>Status_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PO_Report\Prodwise_Report.resx">
+      <DependentUpon>Prodwise_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PO_Report\Overall_Report.resx">
+      <DependentUpon>Overall_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PO_Report\OrderNo_Wise.resx">
+      <DependentUpon>OrderNo_Wise.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Production_Report\DateWise_PD.resx">
+      <DependentUpon>DateWise_PD.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Production_Report\ProdWise.resx">
+      <DependentUpon>ProdWise.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Purchase_Order.resx">
+      <DependentUpon>Purchase_Order.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_BillFormat_A4_1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SalRet_BillFormat_A4_1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Stock_Transfer.resx">
+      <DependentUpon>Stock_Transfer.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Stock_Transferrpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Stock_Transferrpt1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Transaction_Menu.resx">
+      <DependentUpon>Transaction_Menu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Report_Menu.resx">
+      <DependentUpon>Report_Menu.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Balance_Sheet.resx">
+      <DependentUpon>Balance_Sheet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\CityWise_Ledger.resx">
+      <DependentUpon>CityWise_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\City_wise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>City_wise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Collection_Report.resx">
+      <DependentUpon>Collection_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Collection_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Collection_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Outstanding_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Outstanding_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Outstanding_rpt1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Outstanding_rpt12.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\PartyWise_Ledger.resx">
+      <DependentUpon>PartyWise_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\General_Ledger.resx">
+      <DependentUpon>General_Ledger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\PartyWise_Bal.resx">
+      <DependentUpon>PartyWise_Bal.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\Partywise_Ledger_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Partywise_Ledger_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\City_BIllWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>City_BIllWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\City_bal_ledger1_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>City_bal_ledger1_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\City_Ledger_Balance_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>City_Ledger_Balance_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Ledger_Report\DayWise_Balance.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DayWise_Balance.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Auditor_Purchase\Auditor_Purchase.resx">
+      <DependentUpon>Auditor_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Auditor_Purchase\Auditor_pur_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Auditor_pur_report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Auditor_Purchase\Purchase_summary_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Purchase_summary_rpt1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Auditor_Purchase\Pur_GSTtypewise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Pur_GSTtypewise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Auditor_Purchase\Pur_GSTWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Pur_GSTWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Auditor_Purchase\Pur_HSNWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Pur_HSNWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Auditor_Purchase\Purchase_GSTR1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Purchase_GSTR1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase.resx">
+      <DependentUpon>Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\Billwise_Purchase.resx">
+      <DependentUpon>Billwise_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\Billwise_Purchase_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billwise_Purchase_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\BrandWise_Purchase.resx">
+      <DependentUpon>BrandWise_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\BrandWise_Purchase_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrandWise_Purchase_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\CityWise_Purchase.resx">
+      <DependentUpon>CityWise_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\CityWise_Purchasebno_Delivery.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CityWise_Purchasebno_Delivery.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\CityWise_PurchaseProd_Delivery.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CityWise_PurchaseProd_Delivery.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\CityWise_Purchase_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CityWise_Purchase_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\Transport_Purchase.resx">
+      <DependentUpon>Transport_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\CusWise_Purchase.resx">
+      <DependentUpon>CusWise_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\CusWise_Purchase_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CusWise_Purchase_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\Daily_Purchase.resx">
+      <DependentUpon>Daily_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\Daily_Purchase_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Daily_Purchase_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\ProdWise_Purchase.resx">
+      <DependentUpon>ProdWise_Purchase.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase\Purchase_Report\ProdWise_Purchase_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ProdWise_Purchase_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Commission_Report\Agent_ComReport.resx">
+      <DependentUpon>Agent_ComReport.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Comparison_Chart.resx">
+      <DependentUpon>Comparison_Chart.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Current_stock.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Current_stock.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Margin_Rep.resx">
+      <DependentUpon>Margin_Rep.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ProductionStock.resx">
+      <DependentUpon>ProductionStock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\StockValue.resx">
+      <DependentUpon>StockValue.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CurrentStock.resx">
+      <DependentUpon>CurrentStock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Auditor_Sales\Auditor_Sales.resx">
+      <DependentUpon>Auditor_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Auditor_Sales\Sales_B2B.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sales_B2B1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Auditor_Sales\Sales_GSTR1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sales_GSTR1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Auditor_Sales\Sales_GSTtypewise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sales_GSTtypewise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Auditor_Sales\Sales_GSTWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sales_GSTWise_rpt1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Auditor_Sales\Sales_HSNWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sales_HSNWise_rpt1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Auditor_Sales\Sales_summary_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Sales_summary_rpt1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\EMIChart.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>EMIChart.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GSTBill_A5.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GSTBill_A5.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A4_1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A4_1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_BillFormat_A5_2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_BillFormat_A5_2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\GST_vAL.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GST_vAL.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales.resx">
+      <DependentUpon>Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payment\Payment.resx">
+      <DependentUpon>Payment.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Billwise_Sales.resx">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\BrandWise_Sales.resx">
+      <DependentUpon>BrandWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\CityWise_Sales.resx">
+      <DependentUpon>CityWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Citywise_Sales_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Citywise_Sales_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\AgentWise_Sales.resx">
+      <DependentUpon>AgentWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Agentwise_Sales_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Agentwise_Sales_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\AgentWise_SalesProd_Delivery.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>AgentWise_SalesProd_Delivery.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\CusWise_Sales_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CusWise_Sales_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\CusWise_Sales.resx">
+      <DependentUpon>CusWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\ProdWise_Sales.resx">
+      <DependentUpon>ProdWise_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Daily_Sales.resx">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Daily_Sales_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Daily_Sales_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\Billwise_Sales_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billwise_Sales_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\ProdWise_Sales_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ProdWise_Sales_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\BrandWise_Sales_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrandWise_Sales_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\CityWise_Salesbno_Delivery.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CityWise_Salesbno_Delivery.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sales\Sales_Report\CityWise_SalesProd_Delivery.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CityWise_SalesProd_Delivery.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Sample_Form\Sample.resx">
+      <DependentUpon>Sample.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Branch_Master.resx">
+      <DependentUpon>Branch_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Change_Branch.resx">
+      <DependentUpon>Change_Branch.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Login_Master.resx">
+      <DependentUpon>Login_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Rights_Master.resx">
+      <DependentUpon>Rights_Master.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Master_Merger.resx">
+      <DependentUpon>Master_Merger.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_GSTBill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>PurRet_GSTBill.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_GSTBill.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>SalRet_GSTBill.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Purchase_Return.resx">
+      <DependentUpon>Purchase_Return.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\Auditor_PurRet.resx">
+      <DependentUpon>Auditor_PurRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\Billwise_PurRet.resx">
+      <DependentUpon>Billwise_PurRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\Billwise_PurRet_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billwise_PurRet_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\CusWise_PurRet.resx">
+      <DependentUpon>CusWise_PurRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\CusWise_PurRet_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CusWise_PurRet_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\ProdWise_PurRet.resx">
+      <DependentUpon>ProdWise_PurRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\ProdWise_PurRet_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ProdWise_PurRet_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\Auditor_GSTtypewise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Auditor_GSTtypewise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\Auditor_GSTWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Auditor_GSTWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\PurRet_Report\Auditor_HSNWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Auditor_HSNWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Sales_Return.resx">
+      <DependentUpon>Sales_Return.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\Auditor_SRGSTtype_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Auditor_SRGSTtype_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\Auditor_SRGSTWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Auditor_SRGSTWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\Auditor_SRHSNWise_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Auditor_SRHSNWise_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\Auditor_SalRet.resx">
+      <DependentUpon>Auditor_SalRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\Billwise_SalesRet.resx">
+      <DependentUpon>Billwise_SalesRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\Billwise_SalesRet_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Billwise_SalesRet_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\CusWise_SalRet.resx">
+      <DependentUpon>CusWise_SalRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\CusWise_SalRet_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CusWise_SalRet_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\ProdWise_SalRet.resx">
+      <DependentUpon>ProdWise_SalRet.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\SalRet_Report\ProdWise_SalRet_rpt.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ProdWise_SalRet_rpt.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Entry\Production_Entry.resx">
+      <DependentUpon>Production_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transaction\Wastage.resx">
+      <DependentUpon>Wastage.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="App.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Auditor_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Auditor_Purchase.Designer.cs">
+      <DependentUpon>Auditor_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Auditor_pur_report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Auditor_pur_report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Purchase_summary_rpt1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Purchase_summary_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Pur_GSTtypewise_rpt.cs">
+      <DependentUpon>Pur_GSTtypewise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Pur_GSTWise_rpt.cs">
+      <DependentUpon>Pur_GSTWise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Pur_HSNWise_rpt.cs">
+      <DependentUpon>Pur_HSNWise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Auditor_Purchase\Purchase_GSTR1.cs">
+      <DependentUpon>Purchase_GSTR1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase.Designer.cs">
+      <DependentUpon>Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Billwise_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Billwise_Purchase.Designer.cs">
+      <DependentUpon>Billwise_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Billwise_Purchase_rpt.cs">
+      <DependentUpon>Billwise_Purchase_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\BrandWise_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\BrandWise_Purchase.Designer.cs">
+      <DependentUpon>BrandWise_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\BrandWise_Purchase_rpt.cs">
+      <DependentUpon>BrandWise_Purchase_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CityWise_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CityWise_Purchase.Designer.cs">
+      <DependentUpon>CityWise_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CityWise_Purchasebno_Delivery.cs">
+      <DependentUpon>CityWise_Purchasebno_Delivery.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CityWise_PurchaseProd_Delivery.cs">
+      <DependentUpon>CityWise_PurchaseProd_Delivery.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CityWise_Purchase_rpt.cs">
+      <DependentUpon>CityWise_Purchase_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Transport_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Transport_Purchase.Designer.cs">
+      <DependentUpon>Transport_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CusWise_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CusWise_Purchase.Designer.cs">
+      <DependentUpon>CusWise_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\CusWise_Purchase_rpt.cs">
+      <DependentUpon>CusWise_Purchase_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Daily_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Daily_Purchase.Designer.cs">
+      <DependentUpon>Daily_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\Daily_Purchase_rpt.cs">
+      <DependentUpon>Daily_Purchase_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\ProdWise_Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\ProdWise_Purchase.Designer.cs">
+      <DependentUpon>ProdWise_Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase\Purchase_Report\ProdWise_Purchase_rpt.cs">
+      <DependentUpon>ProdWise_Purchase_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Commission_Report\Agent_ComReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Commission_Report\Agent_ComReport.Designer.cs">
+      <DependentUpon>Agent_ComReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Comparison_Chart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Comparison_Chart.designer.cs">
+      <DependentUpon>Comparison_Chart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Current_stock.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Current_stock.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Margin_Rep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Margin_Rep.designer.cs">
+      <DependentUpon>Margin_Rep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ProductionStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\ProductionStock.Designer.cs">
+      <DependentUpon>ProductionStock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\StockValue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\StockValue.Designer.cs">
+      <DependentUpon>StockValue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CurrentStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\CurrentStock.Designer.cs">
+      <DependentUpon>CurrentStock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Auditor_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Auditor_Sales.Designer.cs">
+      <DependentUpon>Auditor_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Sales_B2B1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Sales_B2B.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Sales_GSTR1.cs">
+      <DependentUpon>Sales_GSTR1.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Sales_GSTtypewise_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Sales_GSTtypewise_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Sales_GSTWise_rpt1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Sales_GSTWise_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Sales_HSNWise_rpt1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Sales_HSNWise_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Auditor_Sales\Sales_summary_rpt1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Sales_summary_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\EMIChart.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>EMIChart.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\GSTBill_A5.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GSTBill_A5.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A4_1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GST_BillFormat_A4_1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_BillFormat_A5_2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GST_BillFormat_A5_2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\GST_vAL.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GST_vAL.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales.Designer.cs">
+      <DependentUpon>Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payment\Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payment\Payment.Designer.cs">
+      <DependentUpon>Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Billwise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Billwise_Sales.Designer.cs">
+      <DependentUpon>Billwise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\BrandWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\BrandWise_Sales.Designer.cs">
+      <DependentUpon>BrandWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CityWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CityWise_Sales.Designer.cs">
+      <DependentUpon>CityWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Citywise_Sales_rpt.cs">
+      <DependentUpon>Citywise_Sales_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\AgentWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\AgentWise_Sales.Designer.cs">
+      <DependentUpon>AgentWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Agentwise_Sales_rpt.cs">
+      <DependentUpon>Agentwise_Sales_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\AgentWise_SalesProd_Delivery.cs">
+      <DependentUpon>AgentWise_SalesProd_Delivery.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CusWise_Sales_rpt.cs">
+      <DependentUpon>CusWise_Sales_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CusWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CusWise_Sales.Designer.cs">
+      <DependentUpon>CusWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\ProdWise_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\ProdWise_Sales.Designer.cs">
+      <DependentUpon>ProdWise_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Daily_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Daily_Sales.Designer.cs">
+      <DependentUpon>Daily_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Daily_Sales_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Daily_Sales_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\Billwise_Sales_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Billwise_Sales_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\ProdWise_Sales_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ProdWise_Sales_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\BrandWise_Sales_rpt.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BrandWise_Sales_rpt.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CityWise_Salesbno_Delivery.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CityWise_Salesbno_Delivery.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sales\Sales_Report\CityWise_SalesProd_Delivery.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CityWise_SalesProd_Delivery.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Sample_Form\Sample.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sample_Form\Sample.Designer.cs">
+      <DependentUpon>Sample.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Branch_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Branch_Master.designer.cs">
+      <DependentUpon>Branch_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Change_Branch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Change_Branch.designer.cs">
+      <DependentUpon>Change_Branch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Login_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Login_Master.designer.cs">
+      <DependentUpon>Login_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Rights_Master.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Rights_Master.Designer.cs">
+      <DependentUpon>Rights_Master.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Master_Merger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Master_Merger.Designer.cs">
+      <DependentUpon>Master_Merger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PurRet_GSTBill.cs">
+      <DependentUpon>PurRet_GSTBill.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\SalRet_GSTBill.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SalRet_GSTBill.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Transaction\Purchase_Return.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\Purchase_Return.Designer.cs">
+      <DependentUpon>Purchase_Return.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Auditor_PurRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Auditor_PurRet.Designer.cs">
+      <DependentUpon>Auditor_PurRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Billwise_PurRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Billwise_PurRet.Designer.cs">
+      <DependentUpon>Billwise_PurRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Billwise_PurRet_rpt.cs">
+      <DependentUpon>Billwise_PurRet_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\CusWise_PurRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\CusWise_PurRet.Designer.cs">
+      <DependentUpon>CusWise_PurRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\CusWise_PurRet_rpt.cs">
+      <DependentUpon>CusWise_PurRet_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\ProdWise_PurRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\ProdWise_PurRet.Designer.cs">
+      <DependentUpon>ProdWise_PurRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\ProdWise_PurRet_rpt.cs">
+      <DependentUpon>ProdWise_PurRet_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Auditor_GSTtypewise_rpt.cs">
+      <DependentUpon>Auditor_GSTtypewise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Auditor_GSTWise_rpt.cs">
+      <DependentUpon>Auditor_GSTWise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\PurRet_Report\Auditor_HSNWise_rpt.cs">
+      <DependentUpon>Auditor_HSNWise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\Sales_Return.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\Sales_Return.Designer.cs">
+      <DependentUpon>Sales_Return.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Auditor_SRGSTtype_rpt.cs">
+      <DependentUpon>Auditor_SRGSTtype_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Auditor_SRGSTWise_rpt.cs">
+      <DependentUpon>Auditor_SRGSTWise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Auditor_SRHSNWise_rpt.cs">
+      <DependentUpon>Auditor_SRHSNWise_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Auditor_SalRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Auditor_SalRet.Designer.cs">
+      <DependentUpon>Auditor_SalRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Billwise_SalesRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Billwise_SalesRet.Designer.cs">
+      <DependentUpon>Billwise_SalesRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\Billwise_SalesRet_rpt.cs">
+      <DependentUpon>Billwise_SalesRet_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\CusWise_SalRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\CusWise_SalRet.Designer.cs">
+      <DependentUpon>CusWise_SalRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\CusWise_SalRet_rpt.cs">
+      <DependentUpon>CusWise_SalRet_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\ProdWise_SalRet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\ProdWise_SalRet.Designer.cs">
+      <DependentUpon>ProdWise_SalRet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\SalRet_Report\ProdWise_SalRet_rpt.cs">
+      <DependentUpon>ProdWise_SalRet_rpt.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Entry\Production_Entry.Designer.cs">
+      <DependentUpon>Production_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\Wastage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Transaction\Wastage.designer.cs">
+      <DependentUpon>Wastage.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Customer_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\icons8_people_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Addons-250x256.ico" />
+    <None Include="Resources\002.png" />
+    <None Include="Resources\069.png" />
+    <None Include="Resources\088.png" />
+    <None Include="Resources\085.png" />
+    <Content Include="Resources\1011.png" />
+    <None Include="Resources\comparison_32.png" />
+    <Content Include="Resources\Down.png" />
+    <None Include="Resources\Down1.png" />
+    <None Include="Resources\Down_Arrow1.png" />
+    <None Include="Resources\Down_Arrow11.png" />
+    <None Include="Resources\Down_Arrow.png" />
+    <Content Include="Resources\excel.png" />
+    <Content Include="Resources\filter.png" />
+    <None Include="Resources\icon.png" />
+    <None Include="Resources\Left_Arrow1.png" />
+    <None Include="Resources\Left_Arrow_.png" />
+    <None Include="Resources\inputs_32.png" />
+    <None Include="Resources\home_48px.png" />
+    <None Include="Resources\icons8_exchange_16.png" />
+    <None Include="Resources\icons8_mail_100px_2.png" />
+    <None Include="Resources\icons8_mail_50px.png" />
+    <None Include="Resources\icons8_mail_35px.png" />
+    <None Include="Resources\icons8_charity_32.png" />
+    <None Include="Resources\icons8_lease_32.png" />
+    <Content Include="Resources\pdf.png" />
+    <None Include="Resources\Round2.png" />
+    <None Include="Resources\Reports1.png" />
+    <None Include="Resources\Round1.png" />
+    <None Include="Resources\Purchase1.png" />
+    <None Include="Resources\rep.png" />
+    <None Include="Resources\ret_report_32.png" />
+    <Content Include="Resources\settings.png" />
+    <None Include="Resources\Technical1.png" />
+    <None Include="Resources\SLING_16.png" />
+    <None Include="Resources\SLING_32.png" />
+    <Content Include="Resources\Up.png" />
+    <None Include="Resources\_0021.png" />
+    <None Include="Resources\_002.png" />
+    <None Include="Resources\Up1.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

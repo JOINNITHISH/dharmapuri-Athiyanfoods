@@ -1,0 +1,12 @@
+{
+  "ID": 0,
+  "GSPName": "TaxPro_Sandbox",
+  "AspUserId": "1234568817",
+  "AspPassword": "$RadhaMadhav1",
+  "EWBClientId": "",
+  "EWBClientSecret": "",
+  "EWBGSPUserID": "",
+  "AuthUrl": null,
+  "BaseUrl": "http://gstsandbox.charteredinfo.com/ewaybillapi/v1.03",
+  "AspUrl": null
+}
